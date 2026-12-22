@@ -190366,6 +190366,66 @@
     "wgst": null,
     "cover": "OVC",
     "raw": "METAR EPWA 221100Z 01006KT 4600 -RA BR OVC004 06/06 Q1009 TEMPO 2900 RA BR"
+   },
+   {
+    "obsTime": "2026-12-22T15:30:00+00:00",
+    "temp": 6,
+    "dewp": 5,
+    "wdir": 30,
+    "wspd": 6,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EPWA 221530Z 03006KT 300V060 9999 -RA BKN005 06/05 Q1009 NOSIG"
+   },
+   {
+    "obsTime": "2026-12-22T16:00:00+00:00",
+    "temp": 6,
+    "dewp": 6,
+    "wdir": 30,
+    "wspd": 6,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EPWA 221600Z 03006KT 360V070 9999 -RA BKN005 06/06 Q1010 NOSIG"
+   },
+   {
+    "obsTime": "2026-12-22T16:30:00+00:00",
+    "temp": 6,
+    "dewp": 6,
+    "wdir": 40,
+    "wspd": 4,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EPWA 221630Z 04004KT 360V110 9999 -RA BKN005 06/06 Q1010 TEMPO BKN004"
+   },
+   {
+    "obsTime": "2026-12-22T17:00:00+00:00",
+    "temp": 6,
+    "dewp": 6,
+    "wdir": 10,
+    "wspd": 5,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EPWA 221700Z 01005KT 9999 -RA BKN005 06/06 Q1010 TEMPO BKN004"
+   },
+   {
+    "obsTime": "2026-12-22T17:30:00+00:00",
+    "temp": 6,
+    "dewp": 6,
+    "wdir": 20,
+    "wspd": 4,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EPWA 221730Z 02004KT 360V060 9000 -RA BKN005 06/06 Q1010 TEMPO BKN004"
+   },
+   {
+    "obsTime": "2026-12-22T18:00:00+00:00",
+    "temp": 6,
+    "dewp": 6,
+    "wdir": 30,
+    "wspd": 3,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EPWA 221800Z 03003KT 350V090 9999 -RA BKN004 06/06 Q1010 NOSIG"
    }
   ],
   "market": {
@@ -388351,6 +388411,66 @@
     "wgst": null,
     "cover": "FEW",
     "raw": "METAR LEMD 221100Z 35009KT 300V050 9999 FEW065 11/00 Q1017 NOSIG"
+   },
+   {
+    "obsTime": "2026-12-22T15:30:00+00:00",
+    "temp": 11,
+    "dewp": 1,
+    "wdir": 350,
+    "wspd": 9,
+    "wgst": null,
+    "cover": "SCT",
+    "raw": "METAR LEMD 221530Z 35009KT 310V030 9999 SCT060 SCT070 11/01 Q1018 NOSIG"
+   },
+   {
+    "obsTime": "2026-12-22T16:00:00+00:00",
+    "temp": 10,
+    "dewp": 2,
+    "wdir": 350,
+    "wspd": 5,
+    "wgst": null,
+    "cover": "SCT",
+    "raw": "METAR LEMD 221600Z 35005KT 310V030 9999 SCT060 SCT070 10/02 Q1018 NOSIG"
+   },
+   {
+    "obsTime": "2026-12-22T16:30:00+00:00",
+    "temp": 9,
+    "dewp": 1,
+    "wdir": 10,
+    "wspd": 8,
+    "wgst": null,
+    "cover": "SCT",
+    "raw": "METAR LEMD 221630Z 01008KT 320V040 9999 SCT057 09/01 Q1019 NOSIG"
+   },
+   {
+    "obsTime": "2026-12-22T17:00:00+00:00",
+    "temp": 8,
+    "dewp": 2,
+    "wdir": "VRB",
+    "wspd": 1,
+    "wgst": null,
+    "cover": "SCT",
+    "raw": "METAR LEMD 221700Z VRB01KT 9999 FEW060 SCT070 08/02 Q1019 NOSIG"
+   },
+   {
+    "obsTime": "2026-12-22T17:30:00+00:00",
+    "temp": 7,
+    "dewp": 2,
+    "wdir": "VRB",
+    "wspd": 2,
+    "wgst": null,
+    "cover": "SCT",
+    "raw": "METAR LEMD 221730Z VRB02KT 9999 FEW055 SCT070 07/02 Q1020 NOSIG"
+   },
+   {
+    "obsTime": "2026-12-22T18:00:00+00:00",
+    "temp": 7,
+    "dewp": 1,
+    "wdir": "VRB",
+    "wspd": 2,
+    "wgst": null,
+    "cover": "SCT",
+    "raw": "METAR LEMD 221800Z VRB02KT 9999 FEW066 SCT077 07/01 Q1021 NOSIG"
    }
   ],
   "market": {
@@ -593381,6 +593501,66 @@
     "wgst": null,
     "cover": "BKN",
     "raw": "METAR EHAM 221055Z 14006KT 100V170 9999 FEW007 BKN009 07/06 Q1005 BECMG BKN010"
+   },
+   {
+    "obsTime": "2026-12-22T15:25:00+00:00",
+    "temp": 8,
+    "dewp": 6,
+    "wdir": 160,
+    "wspd": 2,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EHAM 221525Z 16002KT 9999 -DZ FEW010 SCT014 BKN016 08/06 Q1009 NOSIG"
+   },
+   {
+    "obsTime": "2026-12-22T15:55:00+00:00",
+    "temp": 8,
+    "dewp": 6,
+    "wdir": "VRB",
+    "wspd": 1,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EHAM 221555Z VRB01KT 9999 -DZRA FEW008 SCT009 BKN014 08/06 Q1009 TEMPO BKN009"
+   },
+   {
+    "obsTime": "2026-12-22T16:25:00+00:00",
+    "temp": 7,
+    "dewp": 6,
+    "wdir": 200,
+    "wspd": 1,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EHAM 221625Z 20001KT 9999 -DZRA FEW009 BKN014 07/06 Q1009 TEMPO BKN009"
+   },
+   {
+    "obsTime": "2026-12-22T16:55:00+00:00",
+    "temp": 7,
+    "dewp": 7,
+    "wdir": 310,
+    "wspd": 2,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EHAM 221655Z 31002KT 9999 -DZ SCT009 BKN012 07/07 Q1010 TEMPO BKN009"
+   },
+   {
+    "obsTime": "2026-12-22T17:25:00+00:00",
+    "temp": 7,
+    "dewp": 7,
+    "wdir": 320,
+    "wspd": 3,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EHAM 221725Z 32003KT 9999 -DZ SCT006 SCT009 BKN012 07/07 Q1011 TEMPO BKN009"
+   },
+   {
+    "obsTime": "2026-12-22T17:55:00+00:00",
+    "temp": 7,
+    "dewp": 7,
+    "wdir": 320,
+    "wspd": 1,
+    "wgst": null,
+    "cover": "BKN",
+    "raw": "METAR EHAM 221755Z 32001KT 9999 -DZ FEW004 SCT008 BKN012 07/07 Q1011 TEMPO BKN008"
    }
   ],
   "market": {
@@ -771991,6 +772171,66 @@
     "wgst": null,
     "cover": "BKN",
     "raw": "METAR LTAC 221050Z 19003KT 8000 FEW040 BKN100 06/01 Q1023 NOSIG RMK RWY21C 20006KT 160V220 RWY03L 17003KT 140V200 RWY21R 18005KT RWY03R VRB02KT RWY21L 20003KT 160V230"
+   },
+   {
+    "obsTime": "2026-12-22T15:20:00+00:00",
+    "temp": 4,
+    "dewp": 2,
+    "wdir": 200,
+    "wspd": 2,
+    "wgst": null,
+    "cover": "SCT",
+    "raw": "METAR LTAC 221520Z 20002KT 6000 SCT040 SCT100 04/02 Q1021 NOSIG RMK RWY21C 00000KT RWY03L 19002KT RWY21R 00000KT RWY03R 00000KT RWY21L VRB01KT"
+   },
+   {
+    "obsTime": "2026-12-22T15:50:00+00:00",
+    "temp": 2,
+    "dewp": 1,
+    "wdir": "VRB",
+    "wspd": 2,
+    "wgst": null,
+    "cover": "SCT",
+    "raw": "METAR LTAC 221550Z VRB02KT 6000 SCT040 SCT100 02/01 Q1022 NOSIG RMK RWY21C 03003KT RWY03L VRB01KT RWY21R 03002KT RWY03R 00000KT RWY21L 31003KT"
+   },
+   {
+    "obsTime": "2026-12-22T16:20:00+00:00",
+    "temp": 2,
+    "dewp": 1,
+    "wdir": "VRB",
+    "wspd": 2,
+    "wgst": null,
+    "cover": "SCT",
+    "raw": "METAR LTAC 221620Z VRB02KT 6000 SCT040 SCT100 02/01 Q1022 NOSIG RMK RWY21C 27003KT RWY03L VRB02KT RWY21R 24003KT RWY03R 22003KT 180V240 RWY21L 25003KT"
+   },
+   {
+    "obsTime": "2026-12-22T16:50:00+00:00",
+    "temp": 0,
+    "dewp": 0,
+    "wdir": "VRB",
+    "wspd": 2,
+    "wgst": null,
+    "cover": "SCT",
+    "raw": "METAR LTAC 221650Z VRB02KT 4000 BR SCT040 SCT100 00/M00 Q1022 NOSIG RMK RWY21C 00000KT RWY03L 29003KT RWY21R VRB01KT RWY03R VRB02KT RWY21L 00000KT"
+   },
+   {
+    "obsTime": "2026-12-22T17:20:00+00:00",
+    "temp": 2,
+    "dewp": 1,
+    "wdir": "VRB",
+    "wspd": 2,
+    "wgst": null,
+    "cover": "FEW",
+    "raw": "METAR LTAC 221720Z VRB02KT 2600 BR FEW040 02/01 Q1023 BECMG 6000 RMK RWY21C 15003KT 090V160 RWY03L VRB02KT RWY21R 14003KT 110V170 RWY03R 00000KT RWY21L 17003KT 140V210"
+   },
+   {
+    "obsTime": "2026-12-22T17:50:00+00:00",
+    "temp": 1,
+    "dewp": 0,
+    "wdir": "VRB",
+    "wspd": 1,
+    "wgst": null,
+    "cover": "FEW",
+    "raw": "METAR LTAC 221750Z VRB01KT 2300 BR FEW040 01/00 Q1023 BECMG 4000"
    }
   ],
   "market": {
